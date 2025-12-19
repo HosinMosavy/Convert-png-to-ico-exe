@@ -1,0 +1,10 @@
+F:\c# real project\convertor\convertor\bin\Debug\convertor.exe.config
+F:\c# real project\convertor\convertor\bin\Debug\convertor.exe
+F:\c# real project\convertor\convertor\bin\Debug\convertor.pdb
+F:\c# real project\convertor\convertor\obj\Debug\convertor.csproj.AssemblyReference.cache
+F:\c# real project\convertor\convertor\obj\Debug\convertor.Form1.resources
+F:\c# real project\convertor\convertor\obj\Debug\convertor.Properties.Resources.resources
+F:\c# real project\convertor\convertor\obj\Debug\convertor.csproj.GenerateResource.cache
+F:\c# real project\convertor\convertor\obj\Debug\convertor.csproj.CoreCompileInputs.cache
+F:\c# real project\convertor\convertor\obj\Debug\convertor.exe
+F:\c# real project\convertor\convertor\obj\Debug\convertor.pdb
